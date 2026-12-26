@@ -1,0 +1,15 @@
+recording_vectors/frames/frame_01.hex 68 135396437536
+recording_vectors/frames/frame_02.hex 68 88489371781
+recording_vectors/frames/frame_03.hex 68 72611671153
+recording_vectors/frames/frame_04.hex 68 18415904211
+recording_vectors/frames/frame_05.hex 68 14677981671
+recording_vectors/frames/frame_06.hex 68 10348519959
+recording_vectors/frames/frame_07.hex 68 147612269428
+recording_vectors/frames/frame_08.hex 68 88720437722
+recording_vectors/frames/frame_09.hex 68 60282112256
+recording_vectors/frames/frame_10.hex 68 175602372012
+recording_vectors/frames/frame_11.hex 68 102450973360
+recording_vectors/frames/frame_12.hex 68 66354604830
+recording_vectors/frames/frame_13.hex 68 115323966792
+recording_vectors/frames/frame_14.hex 68 68333465117
+recording_vectors/frames/frame_15.hex 68 46239352129

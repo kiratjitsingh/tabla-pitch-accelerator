@@ -1,0 +1,9 @@
+PASS: lag=40 score=77762798186 compute_cycles=111714
+tb/full_frame_tb.sv:99: $finish called at 1127420 (1s)
+PASS: lag=80 score=73766849555 compute_cycles=111714
+tb/full_frame_tb.sv:99: $finish called at 1127420 (1s)
+PASS: lag=128 score=69145469410 compute_cycles=111714
+tb/full_frame_tb.sv:99: $finish called at 1127420 (1s)
+PASS: lag=0 score=0 compute_cycles=111714
+tb/full_frame_tb.sv:99: $finish called at 1127420 (1s)
+ALL FULL-FRAME TESTS PASSED

@@ -1,0 +1,13 @@
+/build/
+/data/
+/technology/
+__pycache__/
+*.pyc
+*.zip
+*.vcd
+
+/results/synthesis/*
+!/results/synthesis/library.sha256
+
+/results/timing/*
+!/results/timing/core.log

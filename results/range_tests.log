@@ -1,0 +1,63 @@
+===== LAG RANGE 32-40 =====
+PASS: lag=34 score=129380924050 compute_cycles=8874
+tb/full_frame_tb.sv:101: $finish called at 99020 (1s)
+PASS: lag=34 score=90194441442 compute_cycles=8874
+tb/full_frame_tb.sv:101: $finish called at 99020 (1s)
+PASS: lag=34 score=73964529146 compute_cycles=8874
+tb/full_frame_tb.sv:101: $finish called at 99020 (1s)
+PASS: lag=34 score=19266274968 compute_cycles=8874
+tb/full_frame_tb.sv:101: $finish called at 99020 (1s)
+PASS: lag=34 score=15257751227 compute_cycles=8874
+tb/full_frame_tb.sv:101: $finish called at 99020 (1s)
+PASS: lag=34 score=10757923459 compute_cycles=8874
+tb/full_frame_tb.sv:101: $finish called at 99020 (1s)
+PASS: lag=34 score=143877905691 compute_cycles=8874
+tb/full_frame_tb.sv:101: $finish called at 99020 (1s)
+PASS: lag=34 score=87877458761 compute_cycles=8874
+tb/full_frame_tb.sv:101: $finish called at 99020 (1s)
+PASS: lag=34 score=59268036099 compute_cycles=8874
+tb/full_frame_tb.sv:101: $finish called at 99020 (1s)
+PASS: lag=34 score=183804459152 compute_cycles=8874
+tb/full_frame_tb.sv:101: $finish called at 99020 (1s)
+PASS: lag=34 score=107317472421 compute_cycles=8874
+tb/full_frame_tb.sv:101: $finish called at 99020 (1s)
+PASS: lag=34 score=69069995338 compute_cycles=8874
+tb/full_frame_tb.sv:101: $finish called at 99020 (1s)
+PASS: lag=34 score=118270875098 compute_cycles=8874
+tb/full_frame_tb.sv:101: $finish called at 99020 (1s)
+PASS: lag=34 score=71209388586 compute_cycles=8874
+tb/full_frame_tb.sv:101: $finish called at 99020 (1s)
+PASS: lag=34 score=47945653877 compute_cycles=8874
+tb/full_frame_tb.sv:101: $finish called at 99020 (1s)
+===== LAG RANGE 64-80 =====
+PASS: lag=68 score=135396437536 compute_cycles=16082
+tb/full_frame_tb.sv:101: $finish called at 171100 (1s)
+PASS: lag=68 score=88489371781 compute_cycles=16082
+tb/full_frame_tb.sv:101: $finish called at 171100 (1s)
+PASS: lag=68 score=72611671153 compute_cycles=16082
+tb/full_frame_tb.sv:101: $finish called at 171100 (1s)
+PASS: lag=68 score=18415904211 compute_cycles=16082
+tb/full_frame_tb.sv:101: $finish called at 171100 (1s)
+PASS: lag=68 score=14677981671 compute_cycles=16082
+tb/full_frame_tb.sv:101: $finish called at 171100 (1s)
+PASS: lag=68 score=10348519959 compute_cycles=16082
+tb/full_frame_tb.sv:101: $finish called at 171100 (1s)
+PASS: lag=68 score=147612269428 compute_cycles=16082
+tb/full_frame_tb.sv:101: $finish called at 171100 (1s)
+PASS: lag=68 score=88720437722 compute_cycles=16082
+tb/full_frame_tb.sv:101: $finish called at 171100 (1s)
+PASS: lag=68 score=60282112256 compute_cycles=16082
+tb/full_frame_tb.sv:101: $finish called at 171100 (1s)
+PASS: lag=68 score=175602372012 compute_cycles=16082
+tb/full_frame_tb.sv:101: $finish called at 171100 (1s)
+PASS: lag=68 score=102450973360 compute_cycles=16082
+tb/full_frame_tb.sv:101: $finish called at 171100 (1s)
+PASS: lag=68 score=66354604830 compute_cycles=16082
+tb/full_frame_tb.sv:101: $finish called at 171100 (1s)
+PASS: lag=68 score=115323966792 compute_cycles=16082
+tb/full_frame_tb.sv:101: $finish called at 171100 (1s)
+PASS: lag=68 score=68333465117 compute_cycles=16082
+tb/full_frame_tb.sv:101: $finish called at 171100 (1s)
+PASS: lag=68 score=46239352129 compute_cycles=16082
+tb/full_frame_tb.sv:101: $finish called at 171100 (1s)
+ALL RANGE TESTS PASSED
