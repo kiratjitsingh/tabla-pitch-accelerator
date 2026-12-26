@@ -13,8 +13,9 @@ pitch estimation for tabla recordings.
 - Ready/valid streaming interface
 
 The design calculates autocorrelation scores for candidate lags
-and selects the lag with the highest positive score. Pitch frequency
-is calculated by dividing the sample rate by the selected lag.
+and selects the lag with the highest positive score. The hardware outputs the selected lag. Pitch frequency can be
+calculated externally as the sample rate divided by the lag.
+A lag of zero indicates that no positive correlation was found.
 
 ## Verification
 
@@ -36,6 +37,8 @@ All 45 recording-frame comparisons across three lag ranges passed.
 
 Restricting the search range to 32-40 reduces computation latency
 by 92.1%. The appropriate range depends on the expected pitch.
+Cycle counts exclude frame loading. Changing the maximum lag
+also changes the number of sample pairs evaluated per lag.
 
 The recording analysis also demonstrates octave ambiguity in
 raw autocorrelation-based pitch estimation.
@@ -82,8 +85,21 @@ Recording tests:
         vvp build/full_frame_sim +samples="$file" +lag="$lag" +score="$score"
     done < recording_vectors/manifest.txt
 
-For alternate lag ranges, override MIN_LAG and MAX_LAG in the
-testbench and use the corresponding recording manifest.
+Alternate lag ranges:
+
+    python3 scripts/evaluate_ranges.py
+
+    iverilog -g2012 -s full_frame_tb -Pfull_frame_tb.MIN_LAG=32 -Pfull_frame_tb.MAX_LAG=40 -o build/range_sim rtl/*.sv tb/full_frame_tb.sv
+
+    while read -r file lag score; do
+        vvp build/range_sim +samples="$file" +lag="$lag" +score="$score" || exit 1
+    done < recording_vectors/manifest-32-40.txt
+
+    iverilog -g2012 -s full_frame_tb -Pfull_frame_tb.MIN_LAG=64 -Pfull_frame_tb.MAX_LAG=80 -o build/range_sim rtl/*.sv tb/full_frame_tb.sv
+
+    while read -r file lag score; do
+        vvp build/range_sim +samples="$file" +lag="$lag" +score="$score" || exit 1
+    done < recording_vectors/manifest-64-80.txt
 
 ## Synthesis
 

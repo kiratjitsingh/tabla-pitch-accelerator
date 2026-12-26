@@ -1,0 +1,4 @@
+   Number of cells:               3143
+   Number of cells:               3001
+   Chip area for module '\pitch_core': 3757.250000
+     of which used for sequential elements: 583.338000 (15.53%)

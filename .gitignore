@@ -11,3 +11,6 @@ __pycache__/
 
 /results/timing/*
 !/results/timing/core.log
+
+!/results/synthesis/summary.txt
+!/results/timing/constraint_check.log
